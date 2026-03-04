@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="e60a42a3e7e0409dac16e00716a50d77" Name="Diagram1">
+        <EntityTypeShape EntityType="ShopsModel.Category" Width="1.5" PointX="0.75" PointY="2.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.Edinit_izmer" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.Manufacturer" Width="1.5" PointX="0.75" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.Order" Width="1.5" PointX="10.25" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.Point" Width="1.5" PointX="8" PointY="4.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.Product" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.ProductOrder" Width="1.5" PointX="12.5" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.Role" Width="1.5" PointX="5.75" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.Status" Width="1.5" PointX="8" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.Supplier" Width="1.5" PointX="0.75" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.sysdiagrams" Width="1.5" PointX="2.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShopsModel.User" Width="1.5" PointX="8" PointY="1.125" IsExpanded="true" />
+        <AssociationConnector Association="ShopsModel.FK_Product_Category" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopsModel.FK_Product_Edinit_izmer" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopsModel.FK_Product_Manufacturer" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopsModel.FK_Order_Point" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopsModel.FK_Order_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopsModel.FK_Order_User" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopsModel.FK_ProductOrder_Order" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopsModel.FK_Product_Supplier" ManuallyRouted="false" />
+        <AssociationConnector Association="ShopsModel.FK_User_Role1" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
